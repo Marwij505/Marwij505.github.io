@@ -1,38 +1,46 @@
 # Marcell Juniar Wijaya — Personal Portfolio
 
-A professional portfolio presenting my interests in Informatics, software engineering,
-application development, data and database systems, and web technologies.
+An English-language portfolio for an Informatics undergraduate interested in software development and engineering, full-stack development, and data technologies.
 
-The site includes an introduction, areas of technical focus, a practical toolkit,
-academic project case studies, education, and contact information. All website copy
-is written in English. Areas of interest are distinguished from demonstrated project
-experience; the featured projects are browser-based applications.
+## Technical focus
+
+- Software Development & Engineering: development, design, testing, debugging, and maintenance.
+- Full-Stack Application Development: application logic, mobile interfaces, and backend integration.
+- Full-Stack Web Development: responsive interfaces, authentication, backend logic, and databases.
+- Data & Database Systems: relational databases, data processing, and analysis.
+
+## Toolkit
+
+Project experience: Python, PHP, JavaScript, HTML5, CSS3, MySQL, Flask, Laravel, Git, and GitHub.
+
+Currently learning and applying: Flutter, Dart, Supabase, and Firebase.
+
+## Projects
+
+Flowlist, Compass Campus, and Bakery Store are existing academic web projects. Mobile Development Coursework and Campus App (SIAKAD) are ongoing work; their descriptions indicate development status rather than a completed production deployment.
 
 ## Local preview
 
-This is a static website built with HTML, CSS, and vanilla JavaScript. No build step
-or package installation is required. From the repository root, run:
+Static HTML, CSS, and vanilla JavaScript. No build tools or package installation are required.
 
 ```sh
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:8000 in a browser.
+Open http://127.0.0.1:8000.
 
 ## Structure
 
-- `index.html`: page content, metadata, and project detail dialogs.
-- `css/style.css`: responsive layout, shared styles, and light/dark themes.
-- `js/script.js`: navigation, theme persistence, dialogs, and screenshot galleries.
-- `assets/`: profile images, project screenshots, technology icons, and the existing CV.
+- `index.html`: content, metadata, and accessible project dialogs.
+- `css/style.css`: layout, responsive design, and themes.
+- `js/script.js`: navigation, theme persistence, project dialogs, and screenshot previews.
+- `assets/images/`: project images, portraits, education logos, and local technology icons.
+- `assets/cv/`: existing CV; update separately when the underlying resume changes.
 
 ## Content maintenance
 
-Keep the introduction, technical focus, project summaries, dialog descriptions, and
-metadata consistent when updating the portfolio. Preserve accurate technology names
-and distinguish learning interests from completed work. Update the linked CV separately
-when the underlying resume changes.
+Update academic data, CV, project status, and technology proficiency only when confirmed. Keep project cards and dialogs aligned. For additional project dialogs, use a unique `data-project="name"` on the button and `id="name-modal"` on a `dialog.project-modal`. Set `aria-controls` and `aria-labelledby` accordingly. Use real screenshots only and avoid publishing sensitive academic records.
 
-Before publishing, check desktop and mobile layouts in both themes, navigation,
-project dialogs, screenshot galleries, and local asset links. The site can be hosted
-directly on GitHub Pages.
+The webpage references optimized WebP images while retaining original PNGs for compatibility with earlier versions. Newly added technology icons are from [Devicon](https://github.com/devicons/devicon); logos remain the property of their respective owners.
+
+Before deployment, test desktop and mobile layouts, both themes, keyboard navigation, project dialogs, screenshot galleries, and local asset links. The site is hosted on [GitHub Pages](https://marwij505.github.io/).

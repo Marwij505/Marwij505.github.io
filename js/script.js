@@ -26,6 +26,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const html = document.documentElement;
     const body = document.body;
 
+    // Move keyboard focus to the main content when the skip link is activated.
+    document.querySelector(".skip-link")?.addEventListener("click", () => {
+        document.getElementById("main-content")?.focus({ preventScroll: true });
+    });
+
     const header = document.getElementById("site-header");
 
     const navMenu = document.getElementById("nav-menu");
@@ -1381,24 +1386,12 @@ document.addEventListener("DOMContentLoaded", () => {
         ];
 
 
-    const projectModalMap = {
-
-        flowlist:
-            document.getElementById(
-                "flowlist-modal"
-            ),
-
-        compass:
-            document.getElementById(
-                "compass-modal"
-            ),
-
-        bakery:
-            document.getElementById(
-                "bakery-modal"
-            )
-
-    };
+    // Discover project dialogs automatically from their IDs.
+    // Adding a new project now only requires matching data-project and dialog ID.
+    const projectModalMap = Object.fromEntries(
+        [...document.querySelectorAll("dialog.project-modal[id$='-modal']")]
+            .map(modal => [modal.id.slice(0, -6), modal])
+    );
 
 
     let lastProjectTrigger =
@@ -1632,7 +1625,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 <img
                     class="lightbox-image"
-                    src=""
                     alt=""
                 >
 
