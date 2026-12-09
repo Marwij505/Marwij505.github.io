@@ -1407,8 +1407,9 @@ html[data-theme="dark"] .availability-card {
 
 
 /* Monochrome icons need visibility in dark mode. */
+
 html[data-theme="dark"] .skill-card img[src*="GitHub"],
-html[data-theme="dark"] .skill-card img[src$="Vercel.svg"] {
+html[data-theme="dark"] .skill-card img[src*="Vercel"] {
     filter: invert(1);
 }
 
