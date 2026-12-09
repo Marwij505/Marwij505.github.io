@@ -1406,10 +1406,9 @@ html[data-theme="dark"] .availability-card {
 }
 
 
-/* GitHub black icon needs visibility in dark mode. */
-
-html[data-theme="dark"]
-.skill-card img[src*="GitHub"] {
+/* Monochrome icons need visibility in dark mode. */
+html[data-theme="dark"] .skill-card img[src*="GitHub"],
+html[data-theme="dark"] .skill-card img[src$="Vercel.svg"] {
     filter: invert(1);
 }
 

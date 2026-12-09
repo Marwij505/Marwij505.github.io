@@ -13,7 +13,7 @@ An English-language portfolio for an Informatics undergraduate interested in sof
 
 Project experience: Python, PHP, JavaScript, HTML5, CSS3, MySQL, Flask, Laravel, Git, and GitHub.
 
-Currently learning and applying: Flutter, Dart, Supabase, and Firebase.
+Currently learning and applying: Flutter, Dart, Supabase, Firebase, and Vercel for web application deployment.
 
 ## Projects
 
